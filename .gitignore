@@ -1,6 +1,5 @@
-﻿# 数据与模型：体积大、且可一键重新生成（python run_analysis.py）
-data/*.csv
-output/results/*.joblib
+﻿# 含真实用户ID的风险清单（隐私/合规，不上传）
+output/results/high_risk_users.csv
 
 # 个人文件：不上传
 个人文件/
@@ -10,8 +9,5 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# 论文源（公开仓库有查重风险，默认不上传；如需上传请删除下面两行）
+# 论文源（公开仓库有查重风险，不上传）
 paper/
-
-# 含真实用户ID的风险清单（隐私/合规，不上传）
-output/results/high_risk_users.csv
